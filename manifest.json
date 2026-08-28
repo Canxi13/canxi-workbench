@@ -1,0 +1,19 @@
+{
+  "name": "灿熙的工作台",
+  "short_name": "灿熙",
+  "description": "灿熙的大一学习生活工作台：课表、倒计时、打卡、背单词、C语言、番茄钟、健康记录",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef2e6",
+  "theme_color": "#7d9471",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
